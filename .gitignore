@@ -1,0 +1,49 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+*.log
+.env
+.env.local
+.env.*.local
+
+# Next.js
+.next/
+out/
+.dist/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uploads/ temp
+uploads/
+
+# database dumps
+*.sql
+
+# build artifacts
+build/
+coverage/
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+ehthumbs.db
+Icon?
+
+# JetBrains
+.idea/
+
+# other
+*.pem
+*.key
+
